@@ -74,11 +74,11 @@ Com este dashboard é possível:
 
 ### Dashboard Principal
 
-> *(screenshots/dashboard.png)*
+> (screenshots/dashboard.png)
 
 ### Modelo de Dados
 
-> *(screenshots/modelagem.png)*
+> (screenshots/modelagem.png)
 
 ---
 
@@ -114,12 +114,19 @@ Este projeto demonstra conhecimentos em:
 
 ---
 
-## 👨‍💻 Autor
+🚀 Como visualizar
+Faça o download do arquivo .pbix.
+Abra utilizando o Power BI Desktop.
+Navegue entre as páginas do relatório.
 
-**José Rafael Santos Pereira**
-
-Profissional de Tecnologia da Informação em transição para a área de **Análise de Dados**, desenvolvendo projetos práticos com foco em **Power BI**, **SQL**, **Python** e **Business Intelligence**.
-
-GitHub: https://github.com/ZeRafaSp
+---
 
 
+👨‍💻 Autor
+José Rafael Santos Pereira
+
+Analista de Sistemas | Power BI | SQL | Python | Flutter | Business Intelligence
+
+GitHub: https://github.com/ZeRafaSp/
+
+LinkedIn: https://www.linkedin.com/in/rafaelsantospereirarsp/
