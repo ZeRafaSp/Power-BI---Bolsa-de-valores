@@ -74,11 +74,11 @@ Com este dashboard é possível:
 
 ### Dashboard Principal
 
-> (screenshots/dashboard.png)
+![dashboard](screenshots/dashboard.png)
 
 ### Modelo de Dados
 
-> (screenshots/modelagem.png)
+![modelagem](screenshots/modelagem.png)
 
 ---
 
@@ -114,16 +114,17 @@ Este projeto demonstra conhecimentos em:
 
 ---
 
-🚀 Como visualizar
-Faça o download do arquivo .pbix.
-Abra utilizando o Power BI Desktop.
-Navegue entre as páginas do relatório.
+## 🚀 Como visualizar
+
+1. Faça o download do arquivo `.pbix`.
+2. Abra utilizando o **Power BI Desktop**.
+3. Navegue entre as páginas do relatório.
 
 ---
 
+## 👨‍💻 Autor
 
-👨‍💻 Autor
-José Rafael Santos Pereira
+**José Rafael Santos Pereira**
 
 Analista de Sistemas | Power BI | SQL | Python | Flutter | Business Intelligence
 
